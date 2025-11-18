@@ -1,0 +1,31 @@
+{
+  "name": "civsim",
+  "version": "1.0.0",
+  "description": "A massive-scale world simulation engine with political systems, economics, demographics, trade, warfare, and culture evolution",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "simulate": "tsx src/index.ts --run",
+    "test": "echo \"Tests coming soon\""
+  },
+  "keywords": [
+    "simulation",
+    "civilization",
+    "world-building",
+    "strategy",
+    "game-engine"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0"
+  }
+}
